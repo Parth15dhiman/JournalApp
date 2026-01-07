@@ -13,7 +13,8 @@ target/
 .springBeans
 .sts4-cache
 
-src/main/java/com/pd_spring/journalApp/Notes.java
+src/main/java/com/pd_spring/journalApp/Notes
+
 ### IntelliJ IDEA ###
 .idea
 *.iws
